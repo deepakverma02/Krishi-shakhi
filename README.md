@@ -2,14 +2,7 @@
 
 > AI-powered agricultural companion empowering farmers with real-time insights, multilingual support, and offline-first accessibility.
 
-[![Next.js](https://img.shields.io/badge/Next.js-14-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-18-blue?style=flat-square&logo=react)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-336791?style=flat-square&logo=postgresql)](https://www.postgresql.org/)
 
-**🌐 [Live Demo](https://krishi-sakhi-nu.vercel.app/)** • **📖 [Documentation](#)** • **🐛 [Report Bug](#)** • **✨ [Request Feature](#)**
-
----
 
 ## ✨ Features
 
